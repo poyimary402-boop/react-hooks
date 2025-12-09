@@ -1,0 +1,46 @@
+/* Light Theme */
+.light-theme {
+  background: #f6f6f6;
+  color: #1a1a1a;
+}
+
+/* Dark Theme */
+.dark-theme {
+  background: #121212;
+  color: #eaeaea;
+}
+
+.app-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+}
+
+.task-form input,
+.task-form textarea,
+.task-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.task-item {
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.dark-theme .task-item {
+  background: #1e1e1e;
+}
+
+.task-item.done {
+  opacity: 0.5;
+  text-decoration: line-through;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+}
